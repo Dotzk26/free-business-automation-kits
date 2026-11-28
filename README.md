@@ -49,31 +49,29 @@ This is what Claude does every day for my staycation business, our booking platf
 18. Builds a new template product and saves it as an Etsy draft. It only goes live when I say publish.
 19. Schedules Pinterest pins every week for the live listings, and sends weekly Etsy and Pinterest stats.
 
-## What you can run with this kit (any business)
+## What you can run with this kit
 
-You don't need a staycation business. Each of my automations is turned into a guide that works for any small business: a cafe, salon, clinic, online shop, agency, contractor, tutor or freelancer. Claude interviews you, then builds the ones that fit.
+Every automation I run is turned into a guide anyone can use for their own business. Claude interviews you, then builds the ones that fit:
 
-| You can run | For example | Guide |
-|---|---|---|
-| A morning brief of your inbox, messages and schedule | A salon owner sees today's bookings, unanswered DMs and supplier emails in one message | [01](systems/01_morning_brief.md) |
-| A finance log book and customer tracker your staff fill in, no bank connection, nightly money report | A cafe's cashier logs sales and expenses from a phone; the owner gets the day's net at 9 PM | [02](systems/02_finance_logbook.md) |
-| Staff time tracking and payslip drafts | A small team logs in and out in the group chat; payslips are ready on payday | [03](systems/03_staff_time_tracking.md) |
-| Unanswered customer messages flagged to staff, and review reply drafts | An online shop never leaves a Shopee or Page message unanswered for hours | [04](systems/04_customer_messages_and_reviews.md) |
-| A knowledge base and auto-reply check | A clinic's FAQ and chatbot answers stay correct when prices or hours change | [05](systems/05_knowledge_base_check.md) |
-| A helper for your website or developer | A shop owner gets plain-word updates and clear requests for their web developer | [06](systems/06_developer_helper.md) |
-| Follow-ups for sign-ups who didn't finish | A gym follows up on people who signed up online but never came in | [07](systems/07_customer_followups.md) |
-| Investor, partner or B2B prospect research and outreach | An agency finds fitting companies and drafts personal emails for the owner to review | [08](systems/08_investor_outreach.md) |
-| Creator and influencer outreach | A skincare brand finds active local creators and offers free products for content | [09](systems/09_creator_outreach.md) |
-| Content 4x from your own best posts | A bakery turns the format of its one viral reel into a daily stream of posts | [10](systems/10_content_4x.md) |
-| Daily posts, posters and Facebook group posting | A tutor posts tips every day on their page and in parent groups | [11](systems/11_daily_posts_and_groups.md) |
-| A content review board and nightly analytics | Approve next week's posts from your phone and see what worked last night | [12](systems/12_content_hub_and_analytics.md) |
-| Video editing from your phone | Record on your phone, upload, get an edited reel back | [13](systems/13_video_editing.md) |
-| An ads helper for Facebook and Instagram | Ad drafts built for you, results checked after 3 days; you publish | [14](systems/14_ads_helper.md) |
-| A product builder for an online shop, with Pinterest and weekly stats | A digital-product seller gets new listings as drafts twice a week | [15](systems/15_online_shop_builder.md) |
-| A business consultant that knows your numbers | Ask "how do I fix this month?" and get advice based on your real figures | [16](systems/16_business_consultant.md) |
-| Run it all from your phone | Approve drafts and stop everything from the Claude app while you're out | [17](systems/17_run_from_your_phone.md) |
+1. [A morning brief of your inbox, messages and schedule](systems/01_morning_brief.md)
+2. [A finance log book and customer tracker your staff fill in, no bank connection, nightly money report](systems/02_finance_logbook.md)
+3. [Staff time tracking and payslip drafts](systems/03_staff_time_tracking.md)
+4. [Unanswered customer messages flagged to staff, and review reply drafts](systems/04_customer_messages_and_reviews.md)
+5. [A knowledge base and auto-reply check](systems/05_knowledge_base_check.md)
+6. [A helper for your website or developer](systems/06_developer_helper.md)
+7. [Follow-ups for sign-ups who didn't finish](systems/07_customer_followups.md)
+8. [Investor, partner or B2B prospect research and outreach](systems/08_investor_outreach.md)
+9. [Creator and influencer outreach](systems/09_creator_outreach.md)
+10. [Content 4x from your own best posts](systems/10_content_4x.md)
+11. [Daily posts, posters and Facebook group posting](systems/11_daily_posts_and_groups.md)
+12. [A content review board and nightly analytics](systems/12_content_hub_and_analytics.md)
+13. [Video editing from your phone](systems/13_video_editing.md)
+14. [An ads helper for Facebook and Instagram](systems/14_ads_helper.md)
+15. [A product builder for an online shop, with Pinterest and weekly stats](systems/15_online_shop_builder.md)
+16. [A business consultant that knows your numbers](systems/16_business_consultant.md)
+17. [Run it all from your phone](systems/17_run_from_your_phone.md)
 
-Your business will have tasks I don't have. Claude maps where your time goes and builds any repeating task from the 8 building blocks in `blocks/`.
+You'll have tasks I don't have. Claude maps where your time goes and builds any repeating task from the 8 building blocks in `blocks/`.
 
 ## What else is inside
 
