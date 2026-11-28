@@ -2,9 +2,9 @@
 
 **1. Get Claude.** Download the Claude desktop app at **claude.ai/download** (Windows or Mac). Sign in and choose a paid plan: **Pro** to start, **Max** if you want many automations or video editing. (You pay and sign in yourself.)
 
-**2. Unzip this kit.** Put the `Business Autopilot Kit` folder in your Documents.
+**2. Download this kit.** On the GitHub page, click the green **Code** button, then **Download ZIP**. Unzip it and put the folder in your Documents.
 
-**3. Open the kit in Claude.** In the Claude app, click the **Code** tab → choose **Local** → pick the `Business Autopilot Kit` folder.
+**3. Open the kit in Claude.** In the Claude app, click the **Code** tab → choose **Local** → pick that folder.
 
 **4. Type: set me up**
 

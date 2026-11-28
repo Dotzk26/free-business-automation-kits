@@ -1,12 +1,12 @@
-# Free Business Automation Kits for Claude (by Jhosua)
+# Free Business Autopilot Kit for Claude (by Jhosua)
 
-This is my whole setup, free: the same plug and play kits I made for Claude, the content kit, and how to set up the free AI video editor I use.
+This is my plug and play setup, free. It's how I automate my own business with Claude, packaged so you can do the same for yours, plus how to set up the free AI video editor I use.
 
 No course. No payment. You download it, open it in Claude, and type **set me up**.
 
 > ## Support local instead of paying me
 >
-> These kits are free. If they helped you, please help our project back:
+> This kit is free. If it helped you, please help our project back:
 >
 > - **[Create your Restorya account](https://restoryastays.com/signup) and book your next staycation with code `FREEREPO` for ₱100 off.**
 > - **Own a condo or a house? [Sign up](https://restoryastays.com/signup) and list it on Restorya.**
@@ -31,44 +31,25 @@ I run about 12 recurring tasks in my business with Claude, on one Claude Max pla
 11. Etsy side hustle: builds templates and uploads them to Etsy.
 12. Knowledge base check: finds outdated info and checks our Meta AI auto-replies.
 
-The kits below are how you build the same kind of setup for your own business. Claude interviews you first, then builds only what fits.
+This kit is how you build the same kind of setup for your own business. Claude interviews you first, maps where your time goes, then builds only what fits, one automation at a time.
 
-## The kits
+## What's inside
 
-Start with **Business Autopilot Kit** if you don't know where to begin. It looks at your whole business and recommends what to automate first.
+- **The setup flow** (`SETUP.md`): Claude interviews you, recommends what to automate first, connects only the apps it needs, builds and tests each automation with you.
+- **8 building blocks** (`blocks/`) that every automation is made from: daily brief, tracking and reports, draft and approve, content create and schedule, watch and alert, process files, outreach, and FAQ replies.
+- **3 ready-made bonus automations** (`bonus/`): nightly money check, inquiry follow-ups, review replies.
+- **The video editor setup** (`bonus/BONUS_video_editor.md` and [video-editor](video-editor/README.md)).
+- **My own 12 tasks as examples** (`examples/EXAMPLES.md`), for ideas only.
+- **Safety rules and a built-in support desk** (`safety_rules.md`, `SUPPORT.md`, `HELP.md`).
 
-| Kit | What it does |
-|---|---|
-| [Business Autopilot Kit](kits/Autopilot_Kit) | The main kit. Claude maps your work and builds your automations one by one (brief, tracking, drafts, posts, alerts, files, outreach, FAQ replies). |
-| [Content Autopilot Kit](kits/Content_Autopilot_Kit) | Captions in your voice, photo headlines, a posting plan, and scheduling after your OK. |
-| [Lead Follow-Up Kit](kits/Lead_Followup_Kit) | Reply drafts for every inquiry, plus up to 2 polite follow-ups. |
-| [Appointment Reminders Kit](kits/Appointment_Reminders_Kit) | Reminder drafts before every booking. |
-| [Class Signup Kit](kits/Class_Signup_Kit) | Signups, seats, waitlist and class reminders. |
-| [Client Onboarding Kit](kits/Client_Onboarding_Kit) | Welcome email, intake checklist, kickoff times and check-ins for new clients. |
-| [Document Chaser Kit](kits/Document_Chaser_Kit) | Tracks and politely chases missing client documents. |
-| [Donor Thanks Kit](kits/Donor_Thanks_Kit) | Thank-you letters and year-end statements for nonprofits. |
-| [Get Paid Kit](kits/Get_Paid_Kit) | Invoice sheet, due dates and payment reminder drafts. |
-| [Job Progress Updates Kit](kits/Job_Progress_Updates_Kit) | Photo progress updates for clients, as a simple PDF. |
-| [Maintenance Desk Kit](kits/Maintenance_Desk_Kit) | Logs and tracks repair requests. |
-| [Online Shop Helper Kit](kits/Online_Shop_Helper_Kit) | Customer reply drafts, order questions, listing drafts and a weekly shop check. |
-| [Price Increase Kit](kits/Price_Increase_Kit) | Plan a price change and draft kind notices per client group. |
-| [Quote and Proposal Kit](kits/Quote_Proposal_Kit) | Quote drafts from your own price list, plus tracking. |
-| [Receipts and Books Kit](kits/Receipts_Books_Kit) | Sorts receipts into simple books. |
-| [Renewals Guard Kit](kits/Renewals_Guard_Kit) | Never miss a renewal, expiry or notice period. |
-| [Repeat Service Reminders Kit](kits/Repeat_Service_Reminders_Kit) | "Your service is due" drafts for past customers. |
-| [Team Playbook Kit](kits/Team_Playbook_Kit) | Turns how you work into clear staff instructions. |
-| [Tender and Grant Finder Kit](kits/Tender_Grant_Finder_Kit) | Finds and scores tenders and grants, drafts from your real material. |
-| [Weekly Numbers Kit](kits/Weekly_Numbers_Kit) | A 5-line weekly report on your key numbers. |
-| [Winback and Newsletter Kit](kits/Winback_Newsletter_Kit) | Win back quiet customers and send a simple newsletter. |
-
-## How to use a kit
+## How to use it
 
 1. **Get Claude.** Download the Claude desktop app at claude.ai/download (Windows or Mac). A paid plan is needed: Pro to start, Max if you want many automations or video editing.
 2. **Download this repo.** Click the green **Code** button, then **Download ZIP**, and unzip it in your Documents.
-3. **Open a kit in Claude.** In the Claude app, open the **Code** tab, choose **Local**, and pick the kit's folder (for example `kits/Autopilot_Kit`).
+3. **Open the folder in Claude.** In the Claude app, open the **Code** tab, choose **Local**, and pick the unzipped folder.
 4. **Type: set me up**
 
-Claude asks your language, interviews you about your business, connects only the apps it needs, and builds and tests each automation with you. Every automation starts in report or draft mode, so nothing is sent or posted without your OK. In a few kits you can later let a routine task send on its own, but only if you ask, and only after it has run cleanly with your approval many times. Claude never pays, buys or moves money in any kit.
+Claude asks your language, interviews you about your business, connects only the apps it needs, and builds and tests each automation with you. Every automation starts in report or draft mode, so nothing is sent or posted without your OK. You can later let a routine task send on its own, but only if you ask, and only after it has run cleanly with your approval many times. Claude never pays, buys or moves money.
 
 ## AI video editor (free)
 
@@ -76,6 +57,6 @@ The video editor I use is **free247editor**, free open-source software by rieCod
 
 ## Rules
 
-- Free to use and share under [CC BY-NC 4.0](LICENSE): credit Jhosua, and no commercial use (don't sell these kits or put them in a paid course). See also [TERMS.md](TERMS.md).
-- No human support. Each kit has a built-in support guide: tell Claude "something's wrong" and it troubleshoots with you.
-- Claude is a product of Anthropic. These kits aren't made or endorsed by Anthropic.
+- Free to use and share under [CC BY-NC 4.0](LICENSE): credit Jhosua, and no commercial use (don't sell this kit or put it in a paid course). See also [TERMS.md](TERMS.md).
+- No human support. Tell Claude "something's wrong" and it troubleshoots with you.
+- Claude is a product of Anthropic. This kit isn't made or endorsed by Anthropic.

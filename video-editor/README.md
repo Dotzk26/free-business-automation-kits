@@ -6,8 +6,8 @@ The editor I use for my reels is **free247editor**: free, open-source software b
 
 ## Easiest way: let Claude set it up
 
-1. Open the [Business Autopilot Kit](../kits/Autopilot_Kit) in Claude and type **set me up** (or, if you're already set up, say "set up the video editor").
-2. Claude follows the kit's guide, [BONUS_video_editor.md](../kits/Autopilot_Kit/bonus/BONUS_video_editor.md): it checks your computer, asks before installing anything (Node, Git, FFmpeg), downloads the editor, and runs its setup with you.
+1. Open this kit's folder in Claude and type **set me up** (or, if you're already set up, say "set up the video editor").
+2. Claude follows the kit's guide, [BONUS_video_editor.md](../bonus/BONUS_video_editor.md): it checks your computer, asks before installing anything (Node, Git, FFmpeg), downloads the editor, and runs its setup with you.
 3. Then open Claude in the `free247editor` folder, put a video in `inbox`, and say "edit this". Give notes in plain words. Say "final" when you're happy.
 
 ## What you need
