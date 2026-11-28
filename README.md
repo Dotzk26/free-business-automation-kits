@@ -53,6 +53,16 @@ This kit is how you build the same kind of setup for your own business. Claude i
 
 ## What's inside
 
+**The 5 main systems I run every day** (`systems/`), ready for Claude to build for you:
+
+1. **Finance log book and customer tracker.** Ask Claude to build a log book your staff can fill in from their phone: sales, expenses and customers (a simple CRM). No bank details, no bank connection. Every night Claude sends you a short money report. Start with a Google Sheet, or have Claude build a small private app with staff logins like mine.
+2. **Content 4x from your own winners.** Claude studies the posts that already went viral on your page, writes down why they worked, and makes every new post in that same format. That's how our page went from about 5 posts a day to about 20: reels, carousels, memes and stories, all after my OK.
+3. **Ads helper.** Claude builds your Facebook and Instagram ads as drafts in Ads Manager (one ad per video or photo, clear names, Meta's AI changes off), then checks results after a few days and tells you which to keep and which to pause. You set the budget and click Publish.
+4. **Business consultant.** Claude keeps one business file with your real numbers, costs and plans, and reads it whenever you ask for advice. You get answers based on your actual figures, like how many sales would close this month's gap.
+5. **Creator outreach.** Claude finds content creators who fit your business, checks they're active, writes personal messages in your voice, follows up once, and tracks every reply in one sheet.
+
+**Also in the kit:**
+
 - **The setup flow** (`SETUP.md`): Claude interviews you, recommends what to automate first, connects only the apps it needs, builds and tests each automation with you.
 - **8 building blocks** (`blocks/`) that every automation is made from: daily brief, tracking and reports, draft and approve, content create and schedule, watch and alert, process files, outreach, and FAQ replies.
 - **3 ready-made bonus automations** (`bonus/`): nightly money check, inquiry follow-ups, review replies.
