@@ -6,7 +6,7 @@ No course. No payment. You download it, open it in Claude, and type **set me up*
 
 > ## Support local instead of paying me
 >
-> This kit is free. If it helped you, please help our project back:
+> This kit is free. If it helped you, please help back what we are building, our local business:
 >
 > - **[Create your Restorya account](https://restoryastays.com/signup) and book your next staycation with code `FREEREPO` for ₱100 off.**
 > - **Own a condo or a house? [Sign up](https://restoryastays.com/signup) and list it on Restorya.**
