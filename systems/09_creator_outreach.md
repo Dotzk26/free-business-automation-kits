@@ -5,11 +5,11 @@
 **Starting trust level:** 2 (Draft). The owner sends or approves every message until they move it up.
 
 ## When to offer it
-- The owner wants creators or influencers to feature their product, place or service (free stay or product, affiliate, or paid).
-- They can offer something real: a free product or stay, a commission, a fee, or exposure.
+- The owner wants creators or influencers to feature their product, place or service (free product or service, affiliate, or paid).
+- They can offer something real: a free product or service, a commission, a fee, or exposure.
 
 ## Ask the owner
-1. What's the offer to creators? (free product or stay in exchange for content, affiliate commission, paid deal). Paid rates are always decided by the owner.
+1. What's the offer to creators? (free product or service in exchange for content, affiliate commission, paid deal). Paid rates are always decided by the owner.
 2. What kind of creators? (niche, location, language, platform: TikTok, Instagram, YouTube; people who talk on camera usually work best)
 3. Minimum fit: how active (posted in the last 14 days) and a typical views level per post.
 4. Who to skip: competitors, anyone already contacted, anyone who said no.

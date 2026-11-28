@@ -1,6 +1,6 @@
 # SYSTEM: Daily posts, posters and Facebook group posting
 
-**What the owner gets:** Claude writes the day's text posts and simple posters (a photo with a big headline) in the owner's voice, builds an hourly schedule, and after the owner approves, posts them on the page or profile and as original posts in the Facebook groups they belong to. The kit creator runs 10 to 15 posts a day this way across two pages.
+**What the owner gets:** Claude writes the day's text posts and simple posters (a photo with a big headline) in the owner's voice, builds an hourly schedule, and after the owner approves, posts them on the page or profile and as original posts in the Facebook groups they belong to.
 **Built from:** Block 4 (Create & schedule).
 **Starting trust level:** 2 (Draft). Posting starts only after the owner approves the calendar (Level 3).
 

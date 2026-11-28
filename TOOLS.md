@@ -9,7 +9,7 @@ Everything my setup runs on, and what each one helps with. Claude installs or co
 | **Claude desktop app** ([claude.ai/download](https://claude.ai/download)), Code tab | Where the kit runs. Claude works with files on your own computer. I use the Max plan. |
 | **Scheduled tasks** (in the Claude app) | Runs each automation at its time: morning brief, nightly money check, daily posts. |
 | **Remote Control** (Claude phone app) | Control everything from your phone: approve drafts, read briefs, say "stop everything". See `systems/17_run_from_your_phone.md`. |
-| **Claude in Chrome** (browser extension) | Lets Claude use websites in your own logged-in Chrome: Facebook, Meta Business Suite, Ads Manager, Airbnb, Etsy, analytics. You sign in yourself. |
+| **Claude in Chrome** (browser extension) | Lets Claude use websites in your own logged-in Chrome: Facebook, Meta Business Suite, Ads Manager, your shop or booking platform, analytics. You sign in yourself. |
 | **Connectors**: Gmail, Google Drive, Notion, calendar | Read and draft emails, read and save files, put priorities on your calendar, keep docs. |
 | **Skills** (built in): Word, Excel, PDF, PowerPoint | Make spreadsheets, reports, payslips and PDFs. |
 | **Your own skills** | Knowledge files Claude reads automatically, like the business consultant (`systems/16_business_consultant.md`) and a content playbook in your voice. |

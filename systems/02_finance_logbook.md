@@ -16,7 +16,7 @@
 2. Who should be able to add entries? (owner only, or staff too). Staff get edit access to the log tabs only.
 3. Which version?
    - **Simple (default):** a Google Sheet. Best to start, works on any phone.
-   - **App version:** a small private web app Claude builds for them, with staff logins and roles (owner, admin, staff, partner), so staff only see the pages they need and partners see only their own share. This is what the kit creator runs. It needs a free hosting and database account the owner creates and signs in to themselves; Claude explains each step. Only people the owner adds can log in.
+   - **App version:** a small private web app Claude builds for them, with staff logins and roles (owner, admin, staff, partner), so staff only see the pages they need and partners see only their own share. It needs a free hosting and database account the owner creates and signs in to themselves; Claude explains each step. Only people the owner adds can log in.
    - Or Excel in `my-business/` if they're not on Google.
 4. Categories for expenses (starter: stock or supplies, rent, utilities, salaries, delivery, ads, repairs, other).
 5. What time should the nightly report come? (default 9 PM)

@@ -14,50 +14,66 @@ No course. No payment. You download it, open it in Claude, and type **set me up*
 >
 > Restorya is our local short-term rental platform here in the Philippines. Thank you for supporting local.
 
-## Everything I run with Claude, and how you build it for your business
+## What I run with Claude (my business)
 
-This kit is my whole setup, not a few picks. Everything my Claude chats do every day that can work for another business is here, as a ready-made guide in `systems/`. Claude interviews you first, then builds the ones that fit your business, one at a time, and you can keep adding more.
-
-It all runs on one Claude Max plan, on my own PC, and I control it from my phone.
+This is what Claude does every day for my staycation business, our booking platform and my side hustles. All of it runs on one Claude Max plan, on my own PC, and I control it from my phone.
 
 **Running the business**
 
-| What I run | Guide |
-|---|---|
-| Morning brief at 5:30 AM: reads my inbox, messages and Claude chats (read only), ranks the day, puts priorities on my calendar | [01_morning_brief](systems/01_morning_brief.md) |
-| Finance log book and customer tracker my staff fill in, no bank connection, nightly money report (Google Sheet, or a private app with staff logins like mine) | [02_finance_logbook](systems/02_finance_logbook.md) |
-| Staff time tracking and payslip drafts | [03_staff_time_tracking](systems/03_staff_time_tracking.md) |
-| Unanswered guest messages to staff, and our host reviews of guests (Airbnb) | [04_customer_messages_and_reviews](systems/04_customer_messages_and_reviews.md) |
-| Knowledge base check and our Meta AI auto-replies | [05_knowledge_base_check](systems/05_knowledge_base_check.md) |
-| Web app helper for our developer | [06_developer_helper](systems/06_developer_helper.md) |
-| Business consultant: one file with our real numbers, so advice is based on actual figures | [16_business_consultant](systems/16_business_consultant.md) |
-| Run everything from my phone with Remote Control, with overnight checks | [17_run_from_your_phone](systems/17_run_from_your_phone.md) |
+1. Morning brief: every day at 5:30 AM, reads the last 24 hours of my Claude chats, inbox and messages (read only), ranks what matters today and puts it on my calendar.
+2. Finance tracker: every night, reviews what we spent and what came in, and updates our tracker.
+3. Staff time tracking: login, logout, lunch.
+4. Airbnb: checks for unanswered guest messages and tells the staff, and drafts our host reviews of guests after checkout.
+5. Knowledge base check: finds outdated info in our docs and checks our Meta AI auto-replies.
+6. Web app helper: watches our platform updates and helps our developer with template code.
+7. Business consultant: a file with our real numbers that Claude reads whenever I ask for business advice.
 
 **Growing the business**
 
-| What I run | Guide |
-|---|---|
-| Follow-ups to hosts who signed up but didn't finish their account, listing or verification | [07_customer_followups](systems/07_customer_followups.md) |
-| Investor research and personal email drafts; I review every one | [08_investor_outreach](systems/08_investor_outreach.md) |
-| Creator outreach: find, vet, message, follow up, track replies | [09_creator_outreach](systems/09_creator_outreach.md) |
-| Ads helper: ad drafts in Ads Manager and results checks; I publish | [14_ads_helper](systems/14_ads_helper.md) |
+8. Host follow-ups: every day, follows up with hosts who signed up but haven't finished their account, listing or verification.
+9. Investor research: finds new investors with public contact details and drafts personal emails. I review every one before it goes out.
+10. Creator outreach: reaches out to content creators and checks for their replies every week.
+11. Meta ads: builds our ad drafts in Ads Manager and checks the results. I review and publish them myself.
 
 **Content**
 
-| What I run | Guide |
-|---|---|
-| Content 4x: Claude copies the format of our own viral posts; our page went from about 5 to about 20 posts a day | [10_content_4x](systems/10_content_4x.md) |
-| Daily posts and posters on my profile and my AI tips page, plus original posts in Facebook groups | [11_daily_posts_and_groups](systems/11_daily_posts_and_groups.md) |
-| Content hub review board for the next 7 days, and nightly analytics | [12_content_hub_and_analytics](systems/12_content_hub_and_analytics.md) |
-| Video editing: I upload raw video to Google Drive, Claude edits it | [13_video_editing](systems/13_video_editing.md) |
+12. Content 4x: copies the format of our own viral reels, so our page went from about 5 posts a day to about 20 (reels, carousels, memes and stories).
+13. Daily Facebook posts: writes the day's posts and posters. After I approve, they go out every hour on my profile.
+14. Community feed: posts our approved daily post on our platform's community page.
+15. Content Hub: one review board of everything going out in the next 7 days, plus a nightly analytics report.
+16. AI tips page: 10 posts a day on my page and in Facebook groups, from a calendar I approved.
+17. Video editing: I upload the raw video to Google Drive, Claude edits it and tells me when it's done.
 
-**Side hustle**
+**Etsy side hustle**
 
-| What I run | Guide |
-|---|---|
-| Etsy: builds new template products as drafts, schedules Pinterest pins, weekly stats | [15_online_shop_builder](systems/15_online_shop_builder.md) |
+18. Builds a new template product and saves it as an Etsy draft. It only goes live when I say publish.
+19. Schedules Pinterest pins every week for the live listings, and sends weekly Etsy and Pinterest stats.
 
-Your business is different from mine, so Claude doesn't stop at this list. It maps where your own time goes and can build any repeating task from the 8 building blocks in `blocks/`.
+## What you can run with this kit (any business)
+
+You don't need a staycation business. Each of my automations is turned into a guide that works for any small business: a cafe, salon, clinic, online shop, agency, contractor, tutor or freelancer. Claude interviews you, then builds the ones that fit.
+
+| You can run | For example | Guide |
+|---|---|---|
+| A morning brief of your inbox, messages and schedule | A salon owner sees today's bookings, unanswered DMs and supplier emails in one message | [01](systems/01_morning_brief.md) |
+| A finance log book and customer tracker your staff fill in, no bank connection, nightly money report | A cafe's cashier logs sales and expenses from a phone; the owner gets the day's net at 9 PM | [02](systems/02_finance_logbook.md) |
+| Staff time tracking and payslip drafts | A small team logs in and out in the group chat; payslips are ready on payday | [03](systems/03_staff_time_tracking.md) |
+| Unanswered customer messages flagged to staff, and review reply drafts | An online shop never leaves a Shopee or Page message unanswered for hours | [04](systems/04_customer_messages_and_reviews.md) |
+| A knowledge base and auto-reply check | A clinic's FAQ and chatbot answers stay correct when prices or hours change | [05](systems/05_knowledge_base_check.md) |
+| A helper for your website or developer | A shop owner gets plain-word updates and clear requests for their web developer | [06](systems/06_developer_helper.md) |
+| Follow-ups for sign-ups who didn't finish | A gym follows up on people who signed up online but never came in | [07](systems/07_customer_followups.md) |
+| Investor, partner or B2B prospect research and outreach | An agency finds fitting companies and drafts personal emails for the owner to review | [08](systems/08_investor_outreach.md) |
+| Creator and influencer outreach | A skincare brand finds active local creators and offers free products for content | [09](systems/09_creator_outreach.md) |
+| Content 4x from your own best posts | A bakery turns the format of its one viral reel into a daily stream of posts | [10](systems/10_content_4x.md) |
+| Daily posts, posters and Facebook group posting | A tutor posts tips every day on their page and in parent groups | [11](systems/11_daily_posts_and_groups.md) |
+| A content review board and nightly analytics | Approve next week's posts from your phone and see what worked last night | [12](systems/12_content_hub_and_analytics.md) |
+| Video editing from your phone | Record on your phone, upload, get an edited reel back | [13](systems/13_video_editing.md) |
+| An ads helper for Facebook and Instagram | Ad drafts built for you, results checked after 3 days; you publish | [14](systems/14_ads_helper.md) |
+| A product builder for an online shop, with Pinterest and weekly stats | A digital-product seller gets new listings as drafts twice a week | [15](systems/15_online_shop_builder.md) |
+| A business consultant that knows your numbers | Ask "how do I fix this month?" and get advice based on your real figures | [16](systems/16_business_consultant.md) |
+| Run it all from your phone | Approve drafts and stop everything from the Claude app while you're out | [17](systems/17_run_from_your_phone.md) |
+
+Your business will have tasks I don't have. Claude maps where your time goes and builds any repeating task from the 8 building blocks in `blocks/`.
 
 ## What else is inside
 

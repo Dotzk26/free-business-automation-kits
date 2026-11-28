@@ -18,7 +18,7 @@
 
 ## How Claude builds it
 1. Create the campaign, ad sets and ads **as drafts**.
-2. **One ad per creative** (one per video, one per image), named in plain words by its hook ("Video - Tagaytay view under 3K"), never codes, so results are easy to read.
+2. **One ad per creative** (one per video, one per image), named in plain words by its hook ("Video - same-day delivery promo"), never codes, so results are easy to read.
 3. Add a tracking tag (UTM) per ad to the website link, so the owner's analytics show which ad sent each visitor.
 4. **Turn off Meta's automatic AI changes** (AI-generated text and image variations, auto-crops, browser add-ons) unless the owner wants them. Meta sometimes turns some back on, so Claude re-checks every ad before reporting it's done.
 5. Write a short summary for the owner: what's in the draft, the budget they gave, and where to click **Publish** themselves.
