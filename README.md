@@ -14,60 +14,57 @@ No course. No payment. You download it, open it in Claude, and type **set me up*
 >
 > Restorya is our local short-term rental platform here in the Philippines. Thank you for supporting local.
 
-## What I really run with Claude
+## Everything I run with Claude, and how you build it for your business
 
-All of this runs on one Claude Max plan, on my own PC. I control it from my phone with Claude's Remote Control, even while I'm out.
+This kit is my whole setup, not a few picks. Everything my Claude chats do every day that can work for another business is here, as a ready-made guide in `systems/`. Claude interviews you first, then builds the ones that fit your business, one at a time, and you can keep adding more.
+
+It all runs on one Claude Max plan, on my own PC, and I control it from my phone.
 
 **Running the business**
 
-1. Morning brief: every day at 5:30 AM, reads the last 24 hours of my Claude chats, inbox and messages (read only), ranks what matters today and puts it on my calendar.
-2. Finance tracker: every night, reviews what we spent and what came in, and updates our tracker.
-3. Staff time tracking: login, logout, lunch.
-4. Airbnb: checks for unanswered guest messages and tells the staff, and drafts our host reviews of guests after checkout.
-5. Knowledge base check: finds outdated info in our docs and checks our Meta AI auto-replies.
-6. Web app helper: watches our platform updates and helps our developer with template code.
+| What I run | Guide |
+|---|---|
+| Morning brief at 5:30 AM: reads my inbox, messages and Claude chats (read only), ranks the day, puts priorities on my calendar | [01_morning_brief](systems/01_morning_brief.md) |
+| Finance log book and customer tracker my staff fill in, no bank connection, nightly money report (Google Sheet, or a private app with staff logins like mine) | [02_finance_logbook](systems/02_finance_logbook.md) |
+| Staff time tracking and payslip drafts | [03_staff_time_tracking](systems/03_staff_time_tracking.md) |
+| Unanswered guest messages to staff, and our host reviews of guests (Airbnb) | [04_customer_messages_and_reviews](systems/04_customer_messages_and_reviews.md) |
+| Knowledge base check and our Meta AI auto-replies | [05_knowledge_base_check](systems/05_knowledge_base_check.md) |
+| Web app helper for our developer | [06_developer_helper](systems/06_developer_helper.md) |
+| Business consultant: one file with our real numbers, so advice is based on actual figures | [16_business_consultant](systems/16_business_consultant.md) |
+| Run everything from my phone with Remote Control, with overnight checks | [17_run_from_your_phone](systems/17_run_from_your_phone.md) |
 
-**Growing Restorya**
+**Growing the business**
 
-7. Host follow-ups: every day, follows up with hosts who signed up but haven't finished their account, listing or verification.
-8. Investor research: finds new investors with public contact details and drafts personal emails. I review every one before it goes out.
-9. Creator outreach: reaches out to content creators and checks for their replies every week.
-10. Meta ads: builds our ad drafts in Ads Manager. I review and publish them myself.
+| What I run | Guide |
+|---|---|
+| Follow-ups to hosts who signed up but didn't finish their account, listing or verification | [07_customer_followups](systems/07_customer_followups.md) |
+| Investor research and personal email drafts; I review every one | [08_investor_outreach](systems/08_investor_outreach.md) |
+| Creator outreach: find, vet, message, follow up, track replies | [09_creator_outreach](systems/09_creator_outreach.md) |
+| Ads helper: ad drafts in Ads Manager and results checks; I publish | [14_ads_helper](systems/14_ads_helper.md) |
 
 **Content**
 
-11. Restorya content: makes the day's reels, carousels and stories for our Restorya pages.
-12. Daily Facebook posts: writes the day's posts and posters. After I approve, they go out every hour on my profile.
-13. Community feed: posts our approved daily post on the Restorya community page.
-14. Content Hub: one review board of everything going out in the next 7 days, plus a nightly analytics report.
-15. AI tips page: 10 posts a day on my Kabulig AI page and in Facebook groups, from a calendar I approved.
-16. Video editing: I upload the raw video to Google Drive, Claude edits it and tells me when it's done.
+| What I run | Guide |
+|---|---|
+| Content 4x: Claude copies the format of our own viral posts; our page went from about 5 to about 20 posts a day | [10_content_4x](systems/10_content_4x.md) |
+| Daily posts and posters on my profile and my AI tips page, plus original posts in Facebook groups | [11_daily_posts_and_groups](systems/11_daily_posts_and_groups.md) |
+| Content hub review board for the next 7 days, and nightly analytics | [12_content_hub_and_analytics](systems/12_content_hub_and_analytics.md) |
+| Video editing: I upload raw video to Google Drive, Claude edits it | [13_video_editing](systems/13_video_editing.md) |
 
-**Etsy side hustle**
+**Side hustle**
 
-17. Builds a new template product and saves it as an Etsy draft. It only goes live when I say publish.
-18. Schedules Pinterest pins every week for the live listings.
-19. Weekly Etsy and Pinterest stats report.
+| What I run | Guide |
+|---|---|
+| Etsy: builds new template products as drafts, schedules Pinterest pins, weekly stats | [15_online_shop_builder](systems/15_online_shop_builder.md) |
 
-This kit is how you build the same kind of setup for your own business. Claude interviews you first, maps where your time goes, then builds only what fits, one automation at a time.
+Your business is different from mine, so Claude doesn't stop at this list. It maps where your own time goes and can build any repeating task from the 8 building blocks in `blocks/`.
 
-## What's inside
+## What else is inside
 
-**The 5 main systems I run every day** (`systems/`), ready for Claude to build for you:
-
-1. **Finance log book and customer tracker.** Ask Claude to build a log book your staff can fill in from their phone: sales, expenses and customers (a simple CRM). No bank details, no bank connection. Every night Claude sends you a short money report. Start with a Google Sheet, or have Claude build a small private app with staff logins like mine.
-2. **Content 4x from your own winners.** Claude studies the posts that already went viral on your page, writes down why they worked, and makes every new post in that same format. That's how our page went from about 5 posts a day to about 20: reels, carousels, memes and stories, all after my OK.
-3. **Ads helper.** Claude builds your Facebook and Instagram ads as drafts in Ads Manager (one ad per video or photo, clear names, Meta's AI changes off), then checks results after a few days and tells you which to keep and which to pause. You set the budget and click Publish.
-4. **Business consultant.** Claude keeps one business file with your real numbers, costs and plans, and reads it whenever you ask for advice. You get answers based on your actual figures, like how many sales would close this month's gap.
-5. **Creator outreach.** Claude finds content creators who fit your business, checks they're active, writes personal messages in your voice, follows up once, and tracks every reply in one sheet.
-
-**Also in the kit:**
-
-- **The setup flow** (`SETUP.md`): Claude interviews you, recommends what to automate first, connects only the apps it needs, builds and tests each automation with you.
-- **8 building blocks** (`blocks/`) that every automation is made from: daily brief, tracking and reports, draft and approve, content create and schedule, watch and alert, process files, outreach, and FAQ replies.
-- **3 ready-made bonus automations** (`bonus/`): nightly money check, inquiry follow-ups, review replies.
-- **The video editor setup** (`bonus/BONUS_video_editor.md` and [video-editor](video-editor/README.md)).
-- **Examples from my own setup** (`examples/EXAMPLES.md`), for ideas only.
+- **The setup flow** (`SETUP.md`): Claude interviews you, maps your work, recommends what to automate first, connects only the apps it needs, builds and tests each automation with you.
+- **8 building blocks** (`blocks/`) every automation is made from: daily brief, tracking and reports, draft and approve, create and schedule, watch and alert, process files, outreach, FAQ replies.
+- **3 quick ready-made automations** (`bonus/`): nightly money check, inquiry follow-ups, review replies, plus the video editor setup.
+- **The tools, plugins and repos I use** ([TOOLS.md](TOOLS.md)): Claude in Chrome, connectors, context-mode, claude-mem, GSD, free247editor, VectCutAPI and more, with what each one helps with.
 - **Safety rules and a built-in support desk** (`safety_rules.md`, `SUPPORT.md`, `HELP.md`).
 
 ## How to use it

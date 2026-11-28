@@ -1,4 +1,4 @@
-# MAIN SYSTEM: Business consultant
+# SYSTEM: Business consultant
 
 **What the owner gets:** Claude becomes a business consultant who knows their business: the numbers, the costs, what's working and what isn't. Ask "how do I fix this month?", "should I raise prices?" or "what can I sell fast?" and get advice based on their real figures, not generic tips.
 **Built from:** Block 1 (Read & brief). It's a knowledge file (a Claude skill) that Claude reads whenever the owner talks about the business, plus a monthly refresh.
@@ -6,7 +6,7 @@
 
 ## When to offer it
 - The owner asks Claude for business advice, ideas, pricing, offers or "what should I do".
-- After the finance log book (`systems/01_finance_logbook.md`) is running, because the consultant gets its numbers from it.
+- After the finance log book (`systems/02_finance_logbook.md`) is running, because the consultant gets its numbers from it.
 
 ## Ask the owner
 1. What the business is, in 2-3 sentences, and what it sells.

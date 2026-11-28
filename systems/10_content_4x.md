@@ -1,4 +1,4 @@
-# MAIN SYSTEM: Content 4x from your own winners
+# SYSTEM: Content 4x from your own winners
 
 **What the owner gets:** Claude studies the posts that already went viral on their own page, writes down exactly why they worked, and makes every new post in that proven format. Same effort from the owner, about 4 times more posts. The kit creator's page went from about 5 posts a day to about 20 (reels, carousels, memes and stories) this way.
 **Built from:** Block 4 (Create & schedule) + Block 6 (Process files), plus the AI video editor (`bonus/BONUS_video_editor.md`) for reels.

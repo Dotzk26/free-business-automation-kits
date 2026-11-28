@@ -100,12 +100,7 @@ Recommend the **top 3** (skip anything with a "skip"). For each: one line on wha
 - **Lots of repeat customer questions:** include **Block 8: Customer FAQ & quick replies** (platform auto-replies first).
 - **Video:** if they make reels/TikToks/YouTube, mention the **bonus AI Video Editor** for later.
 
-**Main systems (always show these, next to the top 3):** the kit creator runs these every day, and each has a ready-made guide in `systems/`. Name each one in a single line and let the owner pick any of them as an automation:
-1. **Finance log book and customer tracker** (`systems/01_finance_logbook.md`): a shared log book staff fill in from their phone, no bank connection, nightly money report.
-2. **Content 4x from your own winners** (`systems/02_content_4x.md`): studies the posts that already went viral on their page and makes every new post in that format, about 4x more posts per day.
-3. **Ads helper** (`systems/03_ads_helper.md`): builds ad drafts and checks results; the owner publishes and sets the budget.
-4. **Business consultant** (`systems/04_business_consultant.md`): one business knowledge file Claude reads, so it can give advice based on the real numbers and plans.
-5. **Creator outreach** (`systems/05_creator_outreach.md`): finds fitting content creators, drafts outreach and follow-ups, tracks replies.
+**The kit creator's systems (always check these against the owner's tasks):** every automation the kit creator runs has a ready-made guide in `systems/` (01 morning brief, 02 finance log book and customer tracker, 03 staff time tracking, 04 customer messages and reviews, 05 knowledge base check, 06 developer helper, 07 sign-up follow-ups, 08 investor outreach, 09 creator outreach, 10 content 4x, 11 daily posts and groups, 12 content hub and analytics, 13 video editing, 14 ads helper, 15 online shop builder, 16 business consultant, 17 run from your phone). When one of the owner's tasks matches a guide, build it from that guide. Show the owner the full list in one short message too, so they can pick any of them. Tasks that match no guide are built from the blocks as usual.
 
 The score is advice: **the owner may choose any task**, inside or outside the top 3. Their biggest pain wins. Default suggestion: the lowest-risk task that saves the most time.
 "Assist only" examples: payroll = Claude computes hours and pay for the owner to check; the owner pays. Quotes = Claude drafts from the owner's written price list; custom jobs are flagged for the owner to price.
@@ -153,7 +148,7 @@ Then offer automation #2 and #3 now (same steps) or later.
 
 ## After setup (any later chat in this folder)
 - **"Add an automation"**: re-read `my-operations.md`, ask what changed, re-score, recommend, then Stages 3–4.
-- **"Set up [a main system]"** (finance log book, content 4x, ads helper, business consultant, creator outreach): follow its guide in `systems/`, then Stages 3–4. Offer any main system they haven't set up yet.
+- **"Set up [a system]"** (any guide in `systems/`): follow its guide, then Stages 3–4. Offer systems they haven't set up yet when they fit.
 - **"Change [automation]"**: edit its RULES.md and TASK file(s), update the scheduled task with the new text, test once, confirm.
 - **"Level up [automation]"**: follow safety_rules.md → "Moving up". Confirm in plain words what it will now do on its own.
 - **"Set up the video editor"**: `bonus/BONUS_video_editor.md`.

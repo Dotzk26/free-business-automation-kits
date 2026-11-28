@@ -1,4 +1,4 @@
-# MAIN SYSTEM: Ads helper (Meta ads)
+# SYSTEM: Ads helper (Meta ads)
 
 **What the owner gets:** Claude sets up the whole Facebook and Instagram ad campaign as drafts in Meta Ads Manager (campaign, ad sets, one ad per creative, clear names, tracking links), then checks the results after a few days and tells the owner which ads to keep and which to pause. The owner sets the budget and clicks Publish.
 **Built from:** Block 4 (Create & schedule) + Block 2 (Track & report), using Claude in Chrome on the owner's own logged-in Ads Manager.
@@ -6,7 +6,7 @@
 
 ## When to offer it
 - The owner wants to run ads but finds Ads Manager confusing, or ran ads before without knowing which ones worked.
-- They already have content that works (see `systems/02_content_4x.md`): good ads usually come from posts that already did well.
+- They already have content that works (see `systems/10_content_4x.md`): good ads usually come from posts that already did well.
 
 ## Ask the owner
 1. What's the goal? (messages, bookings or sales on the website, leads, page growth)

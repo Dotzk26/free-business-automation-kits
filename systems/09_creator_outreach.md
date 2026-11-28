@@ -1,4 +1,4 @@
-# MAIN SYSTEM: Creator outreach
+# SYSTEM: Creator outreach
 
 **What the owner gets:** every day, Claude finds content creators who fit the business, checks they're active and a good match, writes a personal message in the owner's voice, follows up once, and keeps one sheet of who said what. The owner approves the first batches; once the messages are consistently right, Claude can send routine ones on its own.
 **Built from:** Block 3 (Draft → approve → send) + Block 7 (Outreach).

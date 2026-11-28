@@ -1,4 +1,4 @@
-# MAIN SYSTEM: Finance log book and customer tracker (no bank connection)
+# SYSTEM: Finance log book and customer tracker (no bank connection)
 
 **What the owner gets:** one shared log book where the owner and staff write down every sale, expense and customer, like the notebook at the counter but online. Claude builds it, keeps it tidy, and sends a short money report every night. Nothing connects to a bank or e-wallet.
 **Built from:** Block 2 (Track & report).
