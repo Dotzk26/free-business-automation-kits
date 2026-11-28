@@ -8,8 +8,8 @@ No course. No payment. You download it, open it in Claude, and type **set me up*
 >
 > These kits are free. If they help you:
 >
-> - **Book your next staycation on [restoryastays.com](https://restoryastays.com) with code `FREEREPO`.**
-> - **Own a condo or a house? List it on [Restorya](https://restoryastays.com).**
+> - **[Create your Restorya account](https://restoryastays.com/signup) and book your next staycation with code `FREEREPO` for ₱100 off.**
+> - **Own a condo or a house? [Sign up](https://restoryastays.com/signup) and list it on Restorya.**
 > - **Share this repo with a business owner friend.**
 >
 > Restorya is our local short-term rental platform here in the Philippines. Thank you for supporting local.
