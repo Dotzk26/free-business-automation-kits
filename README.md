@@ -16,20 +16,38 @@ No course. No payment. You download it, open it in Claude, and type **set me up*
 
 ## What I really run with Claude
 
-I run about 12 recurring tasks in my business with Claude, on one Claude Max plan (about 79% of the weekly limit):
+All of this runs on one Claude Max plan, on my own PC. I control it from my phone with Claude's Remote Control, even while I'm out.
 
-1. Morning brief: summarizes my inbox, my Claude chats and today's schedule.
-2. Staff time tracking: login, logout, lunch.
-3. Investor research: finds contacts and drafts emails. I review every one before it goes out.
-4. Nightly money check: all spending and money in for the day, with a short report.
-5. Content: writes captions, puts a big headline on photos, and schedules the posts.
-6. Video editing: I upload the raw video to Google Drive, Claude edits it and tells me when it's done.
-7. Creator outreach twice a day, plus handling the replies.
-8. Waitlist follow-ups: reminds hosts to finish their account, listing and verification.
-9. Airbnb: checks for unanswered guest messages and tells the staff, and drafts our host reviews of guests after checkout.
-10. Web app helper: watches our platform updates and helps our developer with template code.
-11. Etsy side hustle: builds templates and uploads them to Etsy.
-12. Knowledge base check: finds outdated info and checks our Meta AI auto-replies.
+**Running the business**
+
+1. Morning brief: every day at 5:30 AM, reads the last 24 hours of my Claude chats, inbox and messages (read only), ranks what matters today and puts it on my calendar.
+2. Finance tracker: every night, reviews what we spent and what came in, and updates our tracker.
+3. Staff time tracking: login, logout, lunch.
+4. Airbnb: checks for unanswered guest messages and tells the staff, and drafts our host reviews of guests after checkout.
+5. Knowledge base check: finds outdated info in our docs and checks our Meta AI auto-replies.
+6. Web app helper: watches our platform updates and helps our developer with template code.
+
+**Growing Restorya**
+
+7. Host follow-ups: every day, follows up with hosts who signed up but haven't finished their account, listing or verification.
+8. Investor research: finds new investors with public contact details and drafts personal emails. I review every one before it goes out.
+9. Creator outreach: reaches out to content creators and checks for their replies every week.
+10. Meta ads: builds our ad drafts in Ads Manager. I review and publish them myself.
+
+**Content**
+
+11. Restorya content: makes the day's reels, carousels and stories for our Restorya pages.
+12. Daily Facebook posts: writes the day's posts and posters. After I approve, they go out every hour on my profile.
+13. Community feed: posts our approved daily post on the Restorya community page.
+14. Content Hub: one review board of everything going out in the next 7 days, plus a nightly analytics report.
+15. AI tips page: 10 posts a day on my Kabulig AI page and in Facebook groups, from a calendar I approved.
+16. Video editing: I upload the raw video to Google Drive, Claude edits it and tells me when it's done.
+
+**Etsy side hustle**
+
+17. Builds a new template product and saves it as an Etsy draft. It only goes live when I say publish.
+18. Schedules Pinterest pins every week for the live listings.
+19. Weekly Etsy and Pinterest stats report.
 
 This kit is how you build the same kind of setup for your own business. Claude interviews you first, maps where your time goes, then builds only what fits, one automation at a time.
 
@@ -39,7 +57,7 @@ This kit is how you build the same kind of setup for your own business. Claude i
 - **8 building blocks** (`blocks/`) that every automation is made from: daily brief, tracking and reports, draft and approve, content create and schedule, watch and alert, process files, outreach, and FAQ replies.
 - **3 ready-made bonus automations** (`bonus/`): nightly money check, inquiry follow-ups, review replies.
 - **The video editor setup** (`bonus/BONUS_video_editor.md` and [video-editor](video-editor/README.md)).
-- **My own 12 tasks as examples** (`examples/EXAMPLES.md`), for ideas only.
+- **Examples from my own setup** (`examples/EXAMPLES.md`), for ideas only.
 - **Safety rules and a built-in support desk** (`safety_rules.md`, `SUPPORT.md`, `HELP.md`).
 
 ## How to use it
