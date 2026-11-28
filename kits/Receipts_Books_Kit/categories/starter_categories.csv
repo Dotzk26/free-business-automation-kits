@@ -1,0 +1,29 @@
+Category,Type,What goes here
+Sales (in person),Income,"Shop, cafe, market stall or counter sales; cash and card takings"
+Online sales and payouts,Income,"Online shop, marketplace and delivery app payouts"
+Service and project fees,Income,"Client invoices, consulting, freelance and project work"
+Tips and other income,Income,"Tips, small one-off income, interest received"
+Refunds received,Income,Money back from suppliers or platforms
+"Stock, ingredients and materials",Expense,Things you sell or make things from
+Packaging and shipping,Expense,"Boxes, bags, labels, postage, courier fees"
+Rent,Expense,"Shop, stall, studio or office rent"
+"Utilities (power, water, gas)",Expense,"Electricity, water, gas bills for the business place"
+Phone and internet,Expense,"Phone plans, internet, mobile data for the business"
+Software and subscriptions,Expense,"Apps, online tools, website hosting, domain names"
+Equipment and tools,Expense,"Machines, devices, tools, furniture"
+Repairs and maintenance,Expense,"Fixing equipment, the shop or the vehicle"
+Marketing and ads,Expense,"Ads, printing, signs, flyers, promo items"
+Platform and payment fees,Expense,"Marketplace fees, card terminal fees, payment app fees"
+Travel and transport,Expense,"Taxis, rideshare, trains, flights, hotels for business"
+Fuel and parking,Expense,"Fuel, tolls, parking for business trips"
+Meals and entertainment (business),Expense,"Client meals, team meals (ask your accountant how these are treated)"
+Office and shop supplies,Expense,"Paper, ink, cleaning supplies, small items"
+"Professional fees (accountant, legal)",Expense,"Accountant, bookkeeper, lawyer, consultant fees"
+Bank fees and interest,Expense,"Account fees, transfer fees, loan interest"
+Wages and contractors,Expense,"Staff pay, freelancers, helpers"
+Insurance,Expense,"Business, shop, equipment or liability insurance"
+"Licences, permits and memberships",Expense,"Business permits, licences, association fees"
+Training and books,Expense,"Courses, workshops, books for the business"
+Cleaning and laundry,Expense,"Cleaning services, laundry, uniforms"
+Owner personal (not business),Expense,Personal purchases that ended up in the inbox or on the business card
+Not sure (ask accountant),Expense,Anything you're unsure about; goes on the month-end open items
